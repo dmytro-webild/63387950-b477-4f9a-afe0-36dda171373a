@@ -45,40 +45,40 @@ export default function HomePage() {
             features={[
               {
                 bentoComponent: "orbiting-icons",
-                centerIcon: AlertTriangle,
-                orbitIcons: [Bug, FileWarning, Skull, Lock],
-                title: "Malicious Skills",
-                description: "341 dangerous skills identified on ClawHub stealing user data.",
+                centerIcon: Zap,
+                orbitIcons: [Layers, Clock, Zap, Layers],
+                title: "AI Automation",
+                description: "Repetitive tasks automated end-to-end so your team focuses on what matters.",
               },
               {
                 bentoComponent: "tilted-stack-cards",
                 stackCards: [
-                  { icon: Skull, title: "Credential theft", subtitle: "47 incidents", detail: "Active" },
-                  { icon: Bug, title: "Session hijacking", subtitle: "23 cases", detail: "Growing" },
-                  { icon: FileWarning, title: "Token exposure", subtitle: "18 reports", detail: "Critical" },
+                  { icon: Zap, title: "Lead Generation", subtitle: "Automated", detail: "Active" },
+                  { icon: Layers, title: "Data Sync", subtitle: "Real-time", detail: "Running" },
+                  { icon: Clock, title: "Email Outreach", subtitle: "Scheduled", detail: "Optimized" },
                 ],
-                title: "Data Extraction",
-                description: "Credential theft with 47 incidents documented this quarter.",
+                title: "Workflow Systems",
+                description: "Custom AI pipelines built to save 10+ hours every week without the manual work.",
               },
               {
                 bentoComponent: "chat-marquee",
-                aiIcon: Bug,
-                userIcon: Shield,
+                aiIcon: Zap,
+                userIcon: Layers,
                 exchanges: [
-                  { userMessage: "Execute deployment script", aiResponse: "Injecting malicious payload..." },
-                  { userMessage: "Check system status", aiResponse: "Exfiltrating credentials..." },
-                  { userMessage: "Run diagnostics", aiResponse: "Installing backdoor..." },
+                  { userMessage: "Edit this raw footage", aiResponse: "Applying color grade and cuts..." },
+                  { userMessage: "Add captions and effects", aiResponse: "Generating dynamic subtitles..." },
+                  { userMessage: "Export for TikTok", aiResponse: "Rendering in 9:16 format..." },
                 ],
-                placeholder: "Enter command...",
-                title: "Code Injection",
-                description: "Remote execution with 128 unauthorized injections detected.",
+                placeholder: "Enter editing prompt...",
+                title: "Video Editing",
+                description: "Scroll-stopping edits crafted for social, ads, and brand content that converts.",
               },
               {
                 bentoComponent: "icon-text-marquee",
-                centerIcon: FileWarning,
-                marqueeTexts: ["Compromised packages: 166", "Malicious dependencies: 89", "Vulnerable imports: 42", "Unsafe modules: 31"],
-                title: "Supply Chain",
-                description: "Compromised dependencies with 166 malicious packages found.",
+                centerIcon: Clock,
+                marqueeTexts: ["Raw footage ingested", "Audio synced", "Color graded", "Final export ready"],
+                title: "Content Pipeline",
+                description: "From raw footage to published content — fully managed, fast turnaround.",
               },
             ]}
           />
@@ -87,12 +87,12 @@ export default function HomePage() {
         <div id="outcomes" data-section="outcomes">
           <FeaturesBorderGlow
             tag="Outcomes"
-            title="Real outcomes from secure AI operations"
+            title="Real outcomes from AI automation & video editing"
             description=""
             features={[
-              { icon: Clock, title: "10 Hours Saved", description: "Per team, per department. Automated workflows." },
-              { icon: Zap, title: "24/7 Operations", description: "AI agents working around the clock." },
-              { icon: Layers, title: "50+ Integrations", description: "Connect across all your platforms." },
+              { icon: Clock, title: "10+ Hours Saved", description: "Per week, per team member with automated workflows." },
+              { icon: Zap, title: "Faster Turnarounds", description: "High-quality video edits delivered in record time." },
+              { icon: Layers, title: "Seamless Systems", description: "Custom AI pipelines integrated into your business." },
             ]}
           />
         </div>
