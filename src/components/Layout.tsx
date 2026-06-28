@@ -49,7 +49,7 @@ export default function Layout() {
                     ],
                   },
                 ]}
-                copyright="© 2024 Merydian. All rights reserved."
+                copyright=""
                 links={[
                   { label: "Terms", href: "/terms" },
                   { label: "Privacy", href: "/privacy" },
