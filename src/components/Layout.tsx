@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarCentered
-                logo="MERYDIAN"
+                logo="LOMOTRON"
                 navItems={[
                   { name: "Security", href: "#security" },
                   { name: "Process", href: "#process" },
@@ -23,7 +23,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <FooterSimpleReveal
-                brand="MERYDIAN"
+                brand="LOMOTRON"
                 columns={[
                   {
                     title: "Product",
