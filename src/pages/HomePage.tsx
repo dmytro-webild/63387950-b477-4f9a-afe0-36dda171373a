@@ -23,7 +23,7 @@ export default function HomePage() {
             description="Done-for-you AI systems and professional video editing, delivered under one roof. Save hours every week and grow faster without the guesswork."
             primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
             secondaryButton={{ text: "Learn More", href: "#security" }}
-            imageSrc="https://storage.googleapis.com/webild/default/templates/merydian/breakdown.avif"
+            imageSrc="https://storage.googleapis.com/webild/default/templates/lomotron/breakdown.avif"
           />
         </div>
 
