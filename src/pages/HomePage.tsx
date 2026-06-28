@@ -152,12 +152,12 @@ export default function HomePage() {
               {
                 name: "Musanna Ammar",
                 role: "CEO",
-                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782647868790-t49fghtw.jpg",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782649384672-96ss8kk0.png",
               },
               {
                 name: "Mujeeb ur Rehman",
                 role: "COO",
-                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782648089616-hg18krdy.jpg",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782649384671-9xyelsiz.png",
               },
             ]}
           />
