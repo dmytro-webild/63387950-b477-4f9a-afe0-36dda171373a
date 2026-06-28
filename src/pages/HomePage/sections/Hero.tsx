@@ -13,7 +13,7 @@ export default function HeroSection(): React.JSX.Element {
         description="Done-for-you AI systems and professional video editing, delivered under one roof. Save hours every week and grow faster without the guesswork."
         primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
         secondaryButton={{ text: "Learn More", href: "#security" }}
-        imageSrc="https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782652604434-lms1y24i.png"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782655897973-72amox5o.png"
       />
             </div>
   );
