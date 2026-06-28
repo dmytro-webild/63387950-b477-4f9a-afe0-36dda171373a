@@ -14,7 +14,7 @@ export default function PricingSection(): React.JSX.Element {
                 plans={[
                   {
                     tag: "Video Editing",
-                    price: "$30–$60",
+                    price: "$70-$100",
                     description: "Per reel, delivered fast.",
                     primaryButton: { text: "Get Started", href: "#contact" },
                     features: [
