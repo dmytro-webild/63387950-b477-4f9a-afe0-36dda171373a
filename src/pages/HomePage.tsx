@@ -86,13 +86,13 @@ export default function HomePage() {
 
         <div id="outcomes" data-section="outcomes">
           <FeaturesBorderGlow
-            tag="Outcomes"
-            title="Real outcomes from AI automation & video editing"
+            tag="Results"
+            title="Real results from smart automation"
             description=""
             features={[
-              { icon: Clock, title: "10+ Hours Saved", description: "Per week, per team member with automated workflows." },
-              { icon: Zap, title: "Faster Turnarounds", description: "High-quality video edits delivered in record time." },
-              { icon: Layers, title: "Seamless Systems", description: "Custom AI pipelines integrated into your business." },
+              { icon: Clock, title: "10+ Hours Saved", description: "Per client, per week. AI handles the grind." },
+              { icon: Zap, title: "24/7 Delivery", description: "Videos and workflows running around the clock." },
+              { icon: Layers, title: "2 Services, 1 Team", description: "AI automation and video editing under one roof." },
             ]}
           />
         </div>
