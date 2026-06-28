@@ -21,7 +21,7 @@ export default function HomePage(): React.JSX.Element {
 
         
 
-        <HeroSection />
+        <HeroSection image="https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782650449277-oy9fmg7k.png" />
 
         <AboutSection />
 
