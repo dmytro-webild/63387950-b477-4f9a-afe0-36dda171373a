@@ -146,23 +146,18 @@ export default function HomePage() {
         <div id="team" data-section="team">
           <TeamOverlayCards
             tag="Team"
-            title="Built by engineers who've deployed AI at scale"
-            description="Years of experience building secure infrastructure for enterprise clients."
+            title="Built by founders who get things done"
+            description="Two builders. One mission. Real results for every client."
             members={[
               {
-                name: "Brody Glanville",
+                name: "Musanna Ammar",
                 role: "CEO",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/merydian/team/ceo.webp",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782647868790-t49fghtw.jpg",
               },
               {
-                name: "Bennett Spooner",
+                name: "Mujeeb ur Rehman",
                 role: "COO",
                 imageSrc: "https://storage.googleapis.com/webild/default/templates/merydian/team/coo.webp",
-              },
-              {
-                name: "Jesse Rurka",
-                role: "CTO",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/merydian/team/cto.webp",
               },
             ]}
           />
