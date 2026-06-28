@@ -157,7 +157,7 @@ export default function HomePage() {
               {
                 name: "Mujeeb ur Rehman",
                 role: "COO",
-                imageSrc: "https://storage.googleapis.com/webild/default/templates/merydian/team/coo.webp",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782648089616-hg18krdy.jpg",
               },
             ]}
           />
