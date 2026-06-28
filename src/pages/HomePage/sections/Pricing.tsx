@@ -26,7 +26,7 @@ export default function PricingSection(): React.JSX.Element {
                   },
                   {
                     tag: "AI Chatbots & Voice",
-                    price: "$1,500+",
+                    price: "$1,000+",
                     description: "Custom AI agents for your business.",
                     primaryButton: { text: "Get Started", href: "#contact" },
                     features: [
@@ -38,7 +38,7 @@ export default function PricingSection(): React.JSX.Element {
                   },
                   {
                     tag: "Web & Mobile Apps",
-                    price: "$3,000+",
+                    price: "$2,500+",
                     description: "Full-stack development.",
                     primaryButton: { text: "Get Started", href: "#contact" },
                     features: [
