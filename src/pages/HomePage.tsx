@@ -15,7 +15,8 @@ import ContactSection from './HomePage/sections/Contact';
 
 
 import HeroSection from './HomePage/sections/Hero';
-import HeroSectionSection from './HomePage/sections/HeroSection';export default function HomePage(): React.JSX.Element {
+import HeroNewSection from './HomePage/sections/HeroNew';
+import HeroNew2Section from './HomePage/sections/HeroNew2';export default function HomePage(): React.JSX.Element {
   return (
 <StyleProvider siteBackground="none" heroBackground="lightRaysCenter" buttonVariant="arrow">
         <SiteBackgroundSlot />
@@ -24,6 +25,7 @@ import HeroSectionSection from './HomePage/sections/HeroSection';export default 
 
 
         <AboutSection />
+      <HeroNew2Section />
 
         <SecuritySection />
 
