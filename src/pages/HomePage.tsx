@@ -29,7 +29,7 @@ export default function HomePage() {
 
         <div id="about" data-section="about">
           <AboutText
-            title="Lomotron is where AI meets the edit suite. We automate what slows you down. We craft visuals that stop the scroll. Businesses waste hours on tasks a machine can handle in seconds. Most agencies pick a lane. We built both. AI automation. Professional video editing. One team. Zero fluff."
+            title="Lomotron builds AI systems that run your business on autopilot. We craft videos that stop the scroll and convert. Automation. Editing. Results."
             primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
             secondaryButton={{ text: "Learn More", href: "#security" }}
           />
