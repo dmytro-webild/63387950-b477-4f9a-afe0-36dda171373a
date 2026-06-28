@@ -29,7 +29,7 @@ export default function HomePage() {
 
         <div id="about" data-section="about">
           <AboutText
-            title="OpenClaw is the most powerful AI agent on the planet. 247,000+ stars. 900+ contributors. Every business should run it. Almost none can deploy it safely."
+            title="Lomotron is where AI meets the edit suite. We automate what slows you down. We craft visuals that stop the scroll. Businesses waste hours on tasks a machine can handle in seconds. Most agencies pick a lane. We built both. AI automation. Professional video editing. One team. Zero fluff."
             primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
             secondaryButton={{ text: "Learn More", href: "#security" }}
           />
