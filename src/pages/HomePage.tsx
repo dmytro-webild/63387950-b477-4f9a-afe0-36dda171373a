@@ -19,8 +19,8 @@ export default function HomePage() {
         <div id="hero" data-section="hero">
           <HeroBillboard
             tag="Enterprise AI Infrastructure"
-            title="Secure AI Infrastructure. Owned by You."
-            description="Enterprise-grade AI operations deployed in your environment. Save 10–20 hours per week without exposing your data."
+            title="AI Automation & Video Editing. Built for Results."
+            description="Done-for-you AI systems and professional video editing, delivered under one roof. Save hours every week and grow faster without the guesswork."
             primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
             secondaryButton={{ text: "Learn More", href: "#security" }}
             imageSrc="https://storage.googleapis.com/webild/default/templates/merydian/breakdown.avif"
