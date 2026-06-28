@@ -100,43 +100,43 @@ export default function HomePage() {
         <div id="pricing" data-section="pricing">
           <PricingLayeredCards
             tag="Pricing"
-            title="One-time deployment. No subscriptions."
-            description="You pay once. You own the infrastructure. No recurring fees, no vendor lock-in."
+            title="Simple pricing. No hidden fees."
+            description="Clear rates, fast delivery, and work that actually moves your business forward."
             plans={[
               {
-                tag: "Single Department",
-                price: "$5,000",
-                description: "AI automation for one department.",
+                tag: "Video Editing",
+                price: "$30–$60",
+                description: "Per reel, delivered fast.",
                 primaryButton: { text: "Get Started", href: "#contact" },
                 features: [
-                  "Multiple OpenClaw instances",
-                  "Docker containerization",
-                  "Management dashboard",
-                  "14-day support",
+                  "Short-form reels & clips",
+                  "Long-form YouTube edits",
+                  "Color grading & sound design",
+                  "Fast turnaround times",
                 ],
               },
               {
-                tag: "Multi-Department",
-                price: "$12,000",
-                description: "AI operations across multiple teams.",
+                tag: "AI Chatbots & Voice",
+                price: "$1,500+",
+                description: "Custom AI agents for your business.",
                 primaryButton: { text: "Get Started", href: "#contact" },
                 features: [
-                  "Everything in Tier 1",
-                  "Cross-department orchestration",
-                  "Role-based permissions",
-                  "30-day support",
+                  "Customer support bots",
+                  "Voice AI receptionists",
+                  "Lead generation agents",
+                  "Internal knowledge bases",
                 ],
               },
               {
-                tag: "On-Site",
-                price: "$25,000",
-                description: "Zero cloud dependency. Air-gapped.",
+                tag: "Web & Mobile Apps",
+                price: "$3,000+",
+                description: "Full-stack development.",
                 primaryButton: { text: "Get Started", href: "#contact" },
                 features: [
-                  "Everything in Tier 2",
-                  "Physical hardware install",
-                  "In-person training",
-                  "60-day support",
+                  "Custom web applications",
+                  "iOS & Android apps",
+                  "SaaS platforms",
+                  "API integrations",
                 ],
               },
             ]}
