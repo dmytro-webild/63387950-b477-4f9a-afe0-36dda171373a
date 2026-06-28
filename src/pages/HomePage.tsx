@@ -165,11 +165,11 @@ export default function HomePage() {
 
         <div id="contact" data-section="contact">
           <ContactCenter
-            tag="Get Started"
-            title="Ready to deploy secure AI infrastructure?"
-            description="Book a discovery call and get started in weeks, not months."
+            tag="Let's Work"
+            title="Ready to automate and grow?"
+            description="Tell us what you need. We'll build it, edit it, and deliver it fast."
             inputPlaceholder="Enter your email"
-            buttonText="Book Discovery Call"
+            buttonText="Get a Free Quote"
           />
         </div>
 
