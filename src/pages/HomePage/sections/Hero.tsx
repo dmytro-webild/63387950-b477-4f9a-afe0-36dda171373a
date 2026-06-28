@@ -8,13 +8,13 @@ export default function HeroSection(): React.JSX.Element {
   return (
     <div id="hero" data-section="hero">
               <HeroBillboard
-                tag="Enterprise AI Infrastructure"
-                title="AI Automation & Video Editing. Built for Results."
-                description="Done-for-you AI systems and professional video editing, delivered under one roof. Save hours every week and grow faster without the guesswork."
-                primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
-                secondaryButton={{ text: "Learn More", href: "#security" }}
-                imageSrc="https://storage.googleapis.com/webild/default/templates/lomotron/breakdown.avif"
-              />
+        tag="Enterprise AI Infrastructure"
+        title="AI Automation & Video Editing. Built for Results."
+        description="Done-for-you AI systems and professional video editing, delivered under one roof. Save hours every week and grow faster without the guesswork."
+        primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
+        secondaryButton={{ text: "Learn More", href: "#security" }}
+        imageSrc="https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782650611052-at76qjoi.png"
+      />
             </div>
   );
 }
