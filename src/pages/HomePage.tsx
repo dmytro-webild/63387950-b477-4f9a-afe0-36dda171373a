@@ -155,9 +155,9 @@ export default function HomePage() {
                 imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782649384672-96ss8kk0.png",
               },
               {
-                name: "Mujeeb ur Rehman",
+                name: "Mujeeb-ur-Rahman",
                 role: "COO",
-                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782649384671-9xyelsiz.png",
+                imageSrc: "https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782649500225-3u7gow9h.jpg",
               },
             ]}
           />
