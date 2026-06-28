@@ -6,7 +6,6 @@
 import { StyleProvider } from "@/components/ui/StyleProvider";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import React from 'react';
-import HeroSection from './HomePage/sections/Hero';
 import AboutSection from './HomePage/sections/About';
 import SecuritySection from './HomePage/sections/Security';
 import OutcomesSection from './HomePage/sections/Outcomes';
@@ -21,7 +20,6 @@ export default function HomePage(): React.JSX.Element {
 
         
 
-        <HeroSection image="https://storage.googleapis.com/webild/users/user_3FPR77oNxfS1qnbXw22n16Dbq5v/uploaded-1782650449277-oy9fmg7k.png" />
 
         <AboutSection />
 
