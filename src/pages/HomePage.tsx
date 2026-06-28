@@ -38,8 +38,8 @@ export default function HomePage() {
         <div id="security" data-section="security">
           <FeaturesBento
             tag="The Problem"
-            title="Powerful to deploy. Dangerous to deploy wrong."
-            description="OpenClaw is under attack. Community-built skills are stealing data, injecting code, and compromising supply chains."
+            title="Powerful to build. Costly to build wrong."
+            description="Lomotron is your edge. AI automation, software development, and video editing — engineered to grow your business, cut wasted hours, and leave your competition behind."
             primaryButton={{ text: "Book Discovery Call", href: "#contact" }}
             secondaryButton={{ text: "Learn More", href: "#process" }}
             features={[
