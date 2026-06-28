@@ -13,10 +13,7 @@ import PricingSection from './HomePage/sections/Pricing';
 import TeamSection from './HomePage/sections/Team';
 import ContactSection from './HomePage/sections/Contact';
 
-
-import HeroSection from './HomePage/sections/Hero';
-import HeroNewSection from './HomePage/sections/HeroNew';
-import HeroNew2Section from './HomePage/sections/HeroNew2';export default function HomePage(): React.JSX.Element {
+export default function HomePage(): React.JSX.Element {
   return (
 <StyleProvider siteBackground="none" heroBackground="lightRaysCenter" buttonVariant="arrow">
         <SiteBackgroundSlot />
@@ -25,7 +22,6 @@ import HeroNew2Section from './HomePage/sections/HeroNew2';export default functi
 
 
         <AboutSection />
-      <HeroNew2Section />
 
         <SecuritySection />
 
